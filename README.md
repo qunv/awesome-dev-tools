@@ -44,4 +44,5 @@ Awesome Dev Tools
   + [Sonalint](https://plugins.jetbrains.com/plugin/7973-sonarlint)
 
 ## Others
+- [BestJSON](https://bestjson.com/) - Format and validate JSON locally in the browser without signup.
 - [Postman](https://www.postman.com/)
